@@ -94,6 +94,26 @@
       bottom: 0;
       right: 0;
     }
+  
+    #splash { position: fixed; inset: 0; overflow: hidden; }
+    #splash img {
+      position: absolute; left: 50%; top: 50%;
+      height: max(min(640px, 100vh), min(75vh, 163vw));
+      transform: translate(-50%, -50%);
+    }
+    #splash i {
+      position: absolute; left: 0; right: 0; top: -480px; bottom: 0;
+      background: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MjAiIGhlaWdodD0iNDgwIiBmaWxsPSIjZmZmIj48Y2lyY2xlIGN4PSI0OSIgY3k9IjM0OSIgcj0iMS41IiBvcGFjaXR5PSIwLjY5Ii8+PGNpcmNsZSBjeD0iMzM1IiBjeT0iMzkzIiByPSIxLjEiIG9wYWNpdHk9IjAuODciLz48Y2lyY2xlIGN4PSIyODciIGN5PSI2IiByPSIxLjMiIG9wYWNpdHk9IjAuOTEiLz48Y2lyY2xlIGN4PSIyOTkiIGN5PSIzOTAiIHI9IjEuMiIgb3BhY2l0eT0iMC44MCIvPjxjaXJjbGUgY3g9IjM2NiIgY3k9IjU3IiByPSIxLjYiIG9wYWNpdHk9IjAuNjciLz48Y2lyY2xlIGN4PSIxNDAiIGN5PSIxOTUiIHI9IjEuNCIgb3BhY2l0eT0iMC44NyIvPjxjaXJjbGUgY3g9IjE1MCIgY3k9IjMxMCIgcj0iMS43IiBvcGFjaXR5PSIwLjYzIi8+PGNpcmNsZSBjeD0iMjM4IiBjeT0iNDc0IiByPSIxLjIiIG9wYWNpdHk9IjAuNTAiLz48Y2lyY2xlIGN4PSI2MSIgY3k9IjMzMSIgcj0iMS45IiBvcGFjaXR5PSIwLjQ3Ii8+PGNpcmNsZSBjeD0iMjg2IiBjeT0iMTg4IiByPSIxLjciIG9wYWNpdHk9IjAuODQiLz48Y2lyY2xlIGN4PSIzOTIiIGN5PSI0MDMiIHI9IjEuNyIgb3BhY2l0eT0iMC43MCIvPjxjaXJjbGUgY3g9IjE5NSIgY3k9IjQ5IiByPSIxLjEiIG9wYWNpdHk9IjAuNzkiLz48Y2lyY2xlIGN4PSIyNTgiIGN5PSIyNDEiIHI9IjEuOCIgb3BhY2l0eT0iMC42NCIvPjxjaXJjbGUgY3g9IjM1OCIgY3k9IjMxMSIgcj0iMS41IiBvcGFjaXR5PSIwLjg3Ii8+PGNpcmNsZSBjeD0iMzgyIiBjeT0iNDIxIiByPSIxLjMiIG9wYWNpdHk9IjAuNTgiLz48Y2lyY2xlIGN4PSI0OCIgY3k9IjM3MSIgcj0iMS4yIiBvcGFjaXR5PSIwLjg1Ii8+PGNpcmNsZSBjeD0iMTM3IiBjeT0iMzc1IiByPSIxLjgiIG9wYWNpdHk9IjAuNTUiLz48Y2lyY2xlIGN4PSIyMzMiIGN5PSIxMTAiIHI9IjEuMiIgb3BhY2l0eT0iMC42MSIvPjxjaXJjbGUgY3g9Ijg3IiBjeT0iNDAwIiByPSIxLjYiIG9wYWNpdHk9IjAuOTUiLz48Y2lyY2xlIGN4PSIxNzAiIGN5PSIzMDkiIHI9IjEuMiIgb3BhY2l0eT0iMC45NCIvPjxjaXJjbGUgY3g9IjYxIiBjeT0iNDEiIHI9IjEuNiIgb3BhY2l0eT0iMC42MyIvPjxjaXJjbGUgY3g9IjI5OSIgY3k9IjI3MSIgcj0iMS40IiBvcGFjaXR5PSIwLjYwIi8+PGNpcmNsZSBjeD0iNDE1IiBjeT0iMTYyIiByPSIxLjEiIG9wYWNpdHk9IjAuODYiLz48Y2lyY2xlIGN4PSIxNDkiIGN5PSIyMzgiIHI9IjEuMyIgb3BhY2l0eT0iMC45MyIvPjxjaXJjbGUgY3g9IjE4MCIgY3k9IjI0MSIgcj0iMS44IiBvcGFjaXR5PSIwLjYzIi8+PGNpcmNsZSBjeD0iMjMwIiBjeT0iMjIzIiByPSIxLjIiIG9wYWNpdHk9IjAuODAiLz48Y2lyY2xlIGN4PSI3OSIgY3k9IjIxNCIgcj0iMS4zIiBvcGFjaXR5PSIwLjcyIi8+PGNpcmNsZSBjeD0iMTgwIiBjeT0iMTg2IiByPSIxLjciIG9wYWNpdHk9IjAuNzAiLz48Y2lyY2xlIGN4PSIzMjkiIGN5PSIxNjIiIHI9IjEuMiIgb3BhY2l0eT0iMC41NiIvPjxjaXJjbGUgY3g9IjkyIiBjeT0iNDciIHI9IjEuNiIgb3BhY2l0eT0iMC44MSIvPjwvc3ZnPg==");
+      animation: snow 16s linear infinite;
+    }
+    #splash i + i {
+      background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MjAiIGhlaWdodD0iNDgwIiBmaWxsPSIjZmZmIj48Y2lyY2xlIGN4PSIxNTQiIGN5PSIzMiIgcj0iMS45IiBvcGFjaXR5PSIwLjc4Ii8+PGNpcmNsZSBjeD0iMTU5IiBjeT0iNDQwIiByPSIyLjQiIG9wYWNpdHk9IjAuNjEiLz48Y2lyY2xlIGN4PSIzOTUiIGN5PSI0MDUiIHI9IjIuMyIgb3BhY2l0eT0iMC45MyIvPjxjaXJjbGUgY3g9IjI2IiBjeT0iMjAzIiByPSIzLjEiIG9wYWNpdHk9IjAuOTEiLz48Y2lyY2xlIGN4PSI3NCIgY3k9IjQzOCIgcj0iMi4zIiBvcGFjaXR5PSIwLjc1Ii8+PGNpcmNsZSBjeD0iMjAwIiBjeT0iNDM1IiByPSIyLjMiIG9wYWNpdHk9IjAuODMiLz48Y2lyY2xlIGN4PSIzMDgiIGN5PSIyOTgiIHI9IjMuMiIgb3BhY2l0eT0iMC44NSIvPjxjaXJjbGUgY3g9IjI1MiIgY3k9IjM3NSIgcj0iMi4yIiBvcGFjaXR5PSIwLjgwIi8+PGNpcmNsZSBjeD0iMTQ5IiBjeT0iMTUiIHI9IjIuMiIgb3BhY2l0eT0iMC43MSIvPjxjaXJjbGUgY3g9IjM5MyIgY3k9IjQyOCIgcj0iMy4yIiBvcGFjaXR5PSIwLjUxIi8+PGNpcmNsZSBjeD0iMTIyIiBjeT0iMjExIiByPSIyLjciIG9wYWNpdHk9IjAuNTMiLz48Y2lyY2xlIGN4PSIxOTIiIGN5PSIyMDMiIHI9IjIuNiIgb3BhY2l0eT0iMC40NyIvPjxjaXJjbGUgY3g9IjI4MyIgY3k9IjMwMSIgcj0iMi43IiBvcGFjaXR5PSIwLjcyIi8+PGNpcmNsZSBjeD0iMzc4IiBjeT0iMjg1IiByPSIyLjAiIG9wYWNpdHk9IjAuODAiLz48L3N2Zz4=");
+      animation-duration: 10s;
+    }
+    @keyframes snow { to { transform: translate3d(0, 480px, 0); } }
+    @media (prefers-reduced-motion: reduce) {
+      #splash i { animation: none; }
+    }
   </style>
   <script id="splash-screen-script">
     function removeSplashFromWeb() {
@@ -109,11 +129,7 @@
     <source srcset="splash/img/branding-dark-1x.png 1x, splash/img/branding-dark-2x.png 2x, splash/img/branding-dark-3x.png 3x, splash/img/branding-dark-4x.png 4x" media="(prefers-color-scheme: dark)">
     <img class="bottom" aria-hidden="true" src="splash/img/branding-1x.png" alt="">
   </picture>
-  <picture id="splash">
-      <source srcset="splash/img/light-1x.png 1x, splash/img/light-2x.png 2x, splash/img/light-3x.png 3x, splash/img/light-4x.png 4x" media="(prefers-color-scheme: light)">
-      <source srcset="splash/img/dark-1x.png 1x, splash/img/dark-2x.png 2x, splash/img/dark-3x.png 3x, splash/img/dark-4x.png 4x" media="(prefers-color-scheme: dark)">
-      <img class="center" aria-hidden="true" src="splash/img/light-1x.png" alt="">
-  </picture>
+  <div id="splash"><i></i><i></i><img aria-hidden="true" src="splash/img/scene.webp" alt=""></div>
   
   
   
