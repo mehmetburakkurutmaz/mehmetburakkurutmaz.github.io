@@ -1,0 +1,132 @@
+<!DOCTYPE html><html><head>
+  <script src="service-worker.js"></script>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/newyear/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="A word game for Lana: riddles, Wordle and the Word Garden.">
+  <meta name="theme-color" content="#202020">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Wordplay">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png">
+
+  <title>Wordplay</title>
+  <link rel="manifest" href="manifest.json">
+  
+  
+  <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+  
+  
+  <style id="splash-screen-style">
+    html {
+      height: 100%
+    }
+
+    body {
+      margin: 0;
+      min-height: 100%;
+      background-color: #202020;
+      background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5MDAiIGhlaWdodD0iMTgwMCIgdmlld0JveD0iMCAwIDkwMCAxODAwIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InMiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMwRjFDNDQiLz48c3RvcCBvZmZzZXQ9Ii4zIiBzdG9wLWNvbG9yPSIjMkI0Njg4Ii8+PHN0b3Agb2Zmc2V0PSIuNSIgc3RvcC1jb2xvcj0iIzhBNzhCOCIvPjxzdG9wIG9mZnNldD0iLjYyIiBzdG9wLWNvbG9yPSIjRkJCNEMwIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9Im4iIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNGRkZGRkYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNDM0Q2RjAiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iOTAwIiBoZWlnaHQ9IjE4MDAiIGZpbGw9InVybCgjcykiLz48Y2lyY2xlIGN4PSI3MCIgY3k9IjEzMCIgcj0iMyIgZmlsbD0iI0ZGRkZGRiIgZmlsbC1vcGFjaXR5PSIuNzUiLz48Y2lyY2xlIGN4PSIxOTAiIGN5PSI2MCIgcj0iMiIgZmlsbD0iI0ZGRkZGRiIgZmlsbC1vcGFjaXR5PSIuNzUiLz48Y2lyY2xlIGN4PSIyNjAiIGN5PSIyNjAiIHI9IjIiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iLjc1Ii8+PGNpcmNsZSBjeD0iMzkwIiBjeT0iMTEwIiByPSIzIiBmaWxsPSIjRkZGRkZGIiBmaWxsLW9wYWNpdHk9Ii43NSIvPjxjaXJjbGUgY3g9IjUyMCIgY3k9IjQwIiByPSIyIiBmaWxsPSIjRkZGRkZGIiBmaWxsLW9wYWNpdHk9Ii43NSIvPjxjaXJjbGUgY3g9IjYxMCIgY3k9IjIxMCIgcj0iMyIgZmlsbD0iI0ZGRkZGRiIgZmlsbC1vcGFjaXR5PSIuNzUiLz48Y2lyY2xlIGN4PSI3MjAiIGN5PSI5MCIgcj0iMiIgZmlsbD0iI0ZGRkZGRiIgZmlsbC1vcGFjaXR5PSIuNzUiLz48Y2lyY2xlIGN4PSI4MzAiIGN5PSIxNzAiIHI9IjMiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iLjc1Ii8+PGNpcmNsZSBjeD0iNjAiIGN5PSIzODAiIHI9IjIiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iLjc1Ii8+PGNpcmNsZSBjeD0iMTYwIiBjeT0iNTIwIiByPSIyIiBmaWxsPSIjRkZGRkZGIiBmaWxsLW9wYWNpdHk9Ii43NSIvPjxjaXJjbGUgY3g9IjMzMCIgY3k9IjQzMCIgcj0iMiIgZmlsbD0iI0ZGRkZGRiIgZmlsbC1vcGFjaXR5PSIuNzUiLz48Y2lyY2xlIGN4PSI1NjAiIGN5PSI0MDAiIHI9IjIiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iLjc1Ii8+PGNpcmNsZSBjeD0iNzcwIiBjeT0iMzQwIiByPSIyIiBmaWxsPSIjRkZGRkZGIiBmaWxsLW9wYWNpdHk9Ii43NSIvPjxjaXJjbGUgY3g9Ijg2MCIgY3k9IjUwMCIgcj0iMiIgZmlsbD0iI0ZGRkZGRiIgZmlsbC1vcGFjaXR5PSIuNzUiLz48Y2lyY2xlIGN4PSI0NTAiIGN5PSI2MjAiIHI9IjIiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iLjc1Ii8+PGNpcmNsZSBjeD0iOTAiIGN5PSI2NjAiIHI9IjIiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iLjc1Ii8+PGNpcmNsZSBjeD0iNzAwIiBjeT0iNjAwIiByPSIyIiBmaWxsPSIjRkZGRkZGIiBmaWxsLW9wYWNpdHk9Ii43NSIvPjxwYXRoIGQ9Ik0wIDEwNzZDMTUwIDEwMzAgMzAwIDEwMzAgNDUwIDEwNjZTNzYwIDEwOTYgOTAwIDEwNDBWMTgwMEgwWiIgZmlsbD0iI0QzRERGMyIvPjxwYXRoIGQ9Ik0wIDExMzZDMTgwIDExNTAgMzAwIDExMDggNDcwIDExMDhTNzYwIDExNTAgOTAwIDExMjBWMTgwMEgwWiIgZmlsbD0idXJsKCNuKSIvPjwvc3ZnPg==");
+      background-size: 100% 100%;
+    }
+
+    .center {
+      margin: 0;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      -ms-transform: translate(-50%, -50%);
+      transform: translate(-50%, -50%);
+    }
+
+    .contain {
+      display:block;
+      width:100%; height:100%;
+      object-fit: contain;
+    }
+
+    .stretch {
+      display:block;
+      width:100%; height:100%;
+    }
+
+    .cover {
+      display:block;
+      width:100%; height:100%;
+      object-fit: cover;
+    }
+
+    .bottom {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      -ms-transform: translate(-50%, 0);
+      transform: translate(-50%, 0);
+    }
+
+    .bottomLeft {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+    }
+
+    .bottomRight {
+      position: absolute;
+      bottom: 0;
+      right: 0;
+    }
+  </style>
+  <script id="splash-screen-script">
+    function removeSplashFromWeb() {
+      document.getElementById("splash")?.remove();
+      document.getElementById("splash-branding")?.remove();
+      document.body.style.background = "transparent";
+    }
+  </script>
+</head>
+<body>
+  <picture id="splash-branding">
+    <source srcset="splash/img/branding-1x.png 1x, splash/img/branding-2x.png 2x, splash/img/branding-3x.png 3x, splash/img/branding-4x.png 4x" media="(prefers-color-scheme: light)">
+    <source srcset="splash/img/branding-dark-1x.png 1x, splash/img/branding-dark-2x.png 2x, splash/img/branding-dark-3x.png 3x, splash/img/branding-dark-4x.png 4x" media="(prefers-color-scheme: dark)">
+    <img class="bottom" aria-hidden="true" src="splash/img/branding-1x.png" alt="">
+  </picture>
+  <picture id="splash">
+      <source srcset="splash/img/light-1x.png 1x, splash/img/light-2x.png 2x, splash/img/light-3x.png 3x, splash/img/light-4x.png 4x" media="(prefers-color-scheme: light)">
+      <source srcset="splash/img/dark-1x.png 1x, splash/img/dark-2x.png 2x, splash/img/dark-3x.png 3x, splash/img/dark-4x.png 4x" media="(prefers-color-scheme: dark)">
+      <img class="center" aria-hidden="true" src="splash/img/light-1x.png" alt="">
+  </picture>
+  
+  
+  
+  
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script src="flutter_bootstrap.js" async=""></script>
+
+
+</body></html>
