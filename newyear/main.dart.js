@@ -126059,8 +126059,8 @@ B.pb.prototype={
 t(a){var s,r,q,p,o,n,m=null,l=this.d,k=B.f([],t.D)
 for(s=this.c,r=s.w,q=0;q<2;++q){p=A.a1[q]
 o=p===A.n
-n=o?9:m
-o=o?m:9
+n=o?6:m
+o=o?m:6
 k.push(new B.jZ(n,20,o,m,m,m,new B.a9m(p,r,m),m))}if(l!=null)k.push(B.d_(m,l,98,m,80,80,36,m))
 k.push(B.d_(m,B.cw(new B.J9(s,m),m,m),m,m,0,0,4,m))
 return B.cD(B.bX(A.a7,k,A.r,A.a0),138,m)}}
@@ -126084,10 +126084,10 @@ q=o?-0.54:0.54
 p=this.c.x
 p===$&&B.c()
 p=Math.max(0,p)
-return B.aKr(new B.cV(q,-1),s*0.13,B.m_(new B.cV(o?-0.54:0.54,-1),b,1+0.1*p,null,null))},
+return B.aKr(new B.cV(q,-1),s*0.13,B.m_(new B.cV(o?-0.54:0.54,-1),b,1+0.05*p,null,null))},
 $S:45}
 B.aT8.prototype={
-$3(a,b,c){return new B.lY(this.a.c,b,this.b,64,null)},
+$3(a,b,c){return new B.lY(this.a.c,b,this.b,67,null)},
 $S:869}
 B.JZ.prototype={
 L(){return"SockState."+this.b}}
